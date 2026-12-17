@@ -13,7 +13,7 @@ This plan defines the foundational project setup, developer tooling, and CI pipe
 ```mermaid
 flowchart TD
     subgraph RepoLayout["Repository Layout"]
-        GoMod["go.mod (Go 1.26.6)\ngithub.com/go-steer/ephemeris"]
+        GoMod["go.mod (Go 1.26.12)\ngithub.com/go-steer/ephemeris"]
         PackageJSON["package.json (Node >= 24)\nScripts -> dev/tools/*"]
         WebDir["web/\n(Three.js, ArrowJS, styles)"]
         CmdPkg["cmd/ + pkg/\n(Go server, orchestrator, MCP)"]

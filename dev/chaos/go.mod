@@ -1,6 +1,6 @@
 module github.com/go-steer/ephemeris/dev/chaos
 
-go 1.26.6
+go 1.26.12
 
 require (
 	golang.org/x/oauth2 v0.36.0
