@@ -1,6 +1,6 @@
 module github.com/go-steer/ephemeris
 
-go 1.26.9
+go 1.26.12
 
 require (
 	github.com/go-steer/mast v0.9.0
